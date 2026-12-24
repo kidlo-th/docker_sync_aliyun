@@ -1,4 +1,5 @@
 # quay.io/ascend/vllm-ascend:nightly-main-a3: registry.cn-hangzhou.aliyuncs.com/erickube/vllm-ascend
 # swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/vllm/vllm-openai:v0.33.0: registry.cn-hangzhou.aliyuncs.com/erickube/vllm-openai:v0.33.0
 # vllm/vllm-openai:v0.33.0: registry.cn-hangzhou.aliyuncs.com/erickube/vllm-openai:v0.33.0
-swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/vllm/vllm-openai:v0.35.0: registry.cn-hangzhou.aliyuncs.com/erickube/vllm-openai
+# swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/vllm/vllm-openai:v0.35.0: registry.cn-hangzhou.aliyuncs.com/erickube/vllm-openai
+quay.io/ascend/vllm-ascend:v0.35.0rc1-a3: registry.cn-hangzhou.aliyuncs.com/erickube/vllm-ascend
